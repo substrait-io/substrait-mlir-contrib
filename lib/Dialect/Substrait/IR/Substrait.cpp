@@ -59,10 +59,6 @@ using namespace mlir::substrait;
 #include "substrait-mlir/Dialect/Substrait/IR/SubstraitOpsDialect.cpp.inc" // IWYU pragma: keep
 
 void SubstraitDialect::initialize() {
-#define GET_OP_LIST
-  addOperations<
-#include "substrait-mlir/Dialect/Substrait/IR/SubstraitOps.cpp.inc" // IWYU pragma: keep
-      >();
   addTypes<
 #define GET_TYPEDEF_LIST
 #include "substrait-mlir/Dialect/Substrait/IR/SubstraitOpsTypes.cpp.inc" // IWYU pragma: keep
